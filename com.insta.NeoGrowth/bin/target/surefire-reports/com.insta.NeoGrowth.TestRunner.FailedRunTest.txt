@@ -1,0 +1,8 @@
+-------------------------------------------------------------------------------
+Test set: com.insta.NeoGrowth.TestRunner.FailedRunTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.01 s <<< FAILURE! - in com.insta.NeoGrowth.TestRunner.FailedRunTest
+com.insta.NeoGrowth.TestRunner.FailedRunTest  Time elapsed: 0.002 s  <<< ERROR!
+io.cucumber.core.exception.CucumberException: Failed to parse 'target\Failed_Scenarios.txt'
+Caused by: java.nio.file.NoSuchFileException: target\Failed_Scenarios.txt
+
